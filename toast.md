@@ -2,7 +2,10 @@
 `$(dom).toast(millisSeconds[,Fn])`
 <br>
 eg: `$('<div>哈哈哈哈</div>').toast(3000)`
-dom 传入任一 dom节点或 html字符串即可，建议传入 html 字符串，因为后续可能多次触发，如若只是传入 ID 或 class 的选择器，在 toast 消失时会 remove 掉 dom 元素，所以可能造成无法第二次弹出提示。
+<br>
+dom 传入任一 dom节点或 html字符串即可，样式可自行自定义，若自定义的样式与默认样式冲突，会自动将自定义样式合并优先，若没有些任何样式，则会使用默认样式;
+<br>
+建议传入 html 字符串，因为后续可能多次触发，如若只是传入 ID 或 class 的选择器，在 toast 消失时会 remove 掉 dom 元素，所以可能造成无法第二次弹出提示;
 
 ## 参数说明
 * ## millisSeconds
